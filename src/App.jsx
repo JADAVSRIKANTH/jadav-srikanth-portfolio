@@ -55,13 +55,13 @@ const education = [
 ];
 
 const certifications = [
+  ["AWS Certified Cloud Practitioner", "AWS · 2026", "AWS-Cloud.pdf"],
   ["Microsoft Certified: SQL AI Developer Associate", "Microsoft · 2026", "Microsoft-SQL-AI.pdf"],
   ["Certified Smart Coder", "Smart Interviews · 2026", "Smart-Coder.pdf"],
   ["Artificial Intelligence Application Developer", "NIELIT · November 2025", "NIELIT-AI.pdf"],
   ["Certified Associate Professional AI ML Engineering (ZC-967) Q", "Zebrold · January 2026", "Zebrold-AI-ML.pdf"],
   ["Python Essentials 2", "Cisco · 2026", "Python-Essentials.pdf"],
   ["SQL Advanced", "HackerRank · 2025", "SQL-Advanced.pdf"],
-  ["AWS Certified Cloud Practitioner", "AWS · 2026", "AWS-Cloud.pdf"],
   ["Programming Using C++", "Infosys Springboard · 2025", "Programming-CPP.pdf"]
 ];
 
